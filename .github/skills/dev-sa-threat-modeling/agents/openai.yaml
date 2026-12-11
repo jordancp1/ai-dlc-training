@@ -1,0 +1,3 @@
+interface:
+  display_name: "Threat Modeling"
+  short_description: "Reusable AIDLC capability for threat modeling"

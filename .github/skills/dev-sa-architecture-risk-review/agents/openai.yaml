@@ -1,0 +1,3 @@
+interface:
+  display_name: "Architecture Risk Review"
+  short_description: "Reusable AIDLC capability for architecture risk review"

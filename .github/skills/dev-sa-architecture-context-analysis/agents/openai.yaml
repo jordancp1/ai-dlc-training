@@ -1,0 +1,3 @@
+interface:
+  display_name: "Architecture Context Analysis"
+  short_description: "Reusable AIDLC capability for architecture context analysis"

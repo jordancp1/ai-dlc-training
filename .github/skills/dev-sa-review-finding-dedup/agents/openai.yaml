@@ -1,0 +1,3 @@
+interface:
+  display_name: "Review Finding Dedup"
+  short_description: "Reusable AIDLC capability for review finding dedup"

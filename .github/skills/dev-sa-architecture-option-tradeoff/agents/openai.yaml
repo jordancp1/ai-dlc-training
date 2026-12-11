@@ -1,0 +1,3 @@
+interface:
+  display_name: "Architecture Option Tradeoff"
+  short_description: "Reusable AIDLC capability for architecture option tradeoff"

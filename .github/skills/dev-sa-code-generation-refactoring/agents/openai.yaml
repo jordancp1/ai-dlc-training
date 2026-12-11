@@ -1,0 +1,3 @@
+interface:
+  display_name: "Code Generation Refactoring"
+  short_description: "Reusable AIDLC capability for code generation refactoring"

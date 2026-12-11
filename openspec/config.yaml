@@ -1,0 +1,19 @@
+schema: spec-driven
+
+context: |
+  Read AGENTS.md (Context Pack v1.0) first; don't restate or override it here.
+  Stack: Python 3.12 and FastAPI for the greenfield web console.
+  Test framework: pytest.
+  Synthetic data only; do not use live bank or transaction data.
+
+rules:
+  proposal:
+    - Reference one BR-nn business requirement for each proposed scenario.
+    - Keep scope statements in the proposal limited to references to AGENTS.md; do not restate or override the Context Pack.
+  specs:
+    - Give every scenario an ID matching REC-nnn or IMP-nnn.
+    - Include explicit WHEN and THEN steps for every scenario.
+  design:
+    - Cite the Product Rules from AGENTS.md that each design relies on.
+  tasks:
+    - Make each task one reviewable diff that names its scenario ID.

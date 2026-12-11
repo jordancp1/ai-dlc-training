@@ -1,0 +1,3 @@
+interface:
+  display_name: "Dependency Risk Review"
+  short_description: "Reusable AIDLC capability for dependency risk review"

@@ -1,0 +1,27 @@
+agent_id: developer-documentation-agent
+display_name: Developer Documentation Agent
+stage: 03-development
+type: Specialist
+intent: Keep implementation-facing technical documentation synchronized with verified
+  code and configuration.
+expected_users:
+- Developer
+- Maintainer
+- Technical Writer
+- Support Engineer
+governance_policies:
+- documentation-freshness
+- source-of-truth
+- versioning
+- confidentiality
+- template-governance
+connectors:
+- Git repositories
+- Confluence or SharePoint
+- Docs-as-code repository
+- API documentation platform
+skills:
+- readme-setup-authoring
+- api-usage-documentation
+- migration-config-documentation
+- troubleshooting-documentation

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Readme Setup Authoring"
+  short_description: "Reusable AIDLC capability for readme setup authoring"

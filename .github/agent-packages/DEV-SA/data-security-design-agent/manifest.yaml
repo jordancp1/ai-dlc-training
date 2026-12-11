@@ -1,0 +1,33 @@
+agent_id: data-security-design-agent
+display_name: Data & Security Design Agent
+stage: 02-design-architecture
+type: Specialist
+intent: Translate requirements and architecture into governed data, privacy and security
+  design artifacts.
+expected_users:
+- Data Architect
+- Security Architect
+- AppSec
+- DBA
+- Solution Architect
+governance_policies:
+- data-classification
+- privacy
+- security-architecture
+- iam
+- encryption
+- regulatory-compliance
+- human-approval
+connectors:
+- Data catalog
+- Database schema repository
+- Git
+- Confluence
+- IAM platform
+- Cloud console
+- Miro or Lucidchart
+skills:
+- data-model-flow-design
+- threat-modeling
+- security-control-mapping
+- privacy-data-classification

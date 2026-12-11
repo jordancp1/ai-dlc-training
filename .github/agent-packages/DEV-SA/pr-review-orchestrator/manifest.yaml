@@ -1,0 +1,28 @@
+agent_id: pr-review-orchestrator
+display_name: PR Review Orchestrator
+stage: 04-code-review
+type: Manager
+intent: Determine risk-aware review scope, route checks and consolidate actionable
+  evidence-backed PR findings.
+expected_users:
+- Tech Lead
+- Senior Developer
+- Reviewer
+- Engineering Manager
+governance_policies:
+- review-policy
+- branch-protection
+- risk-classification
+- security-policy
+- architecture-compliance
+- segregation-of-duties
+connectors:
+- GitHub GitLab or Bitbucket
+- Jira or Azure DevOps
+- Static analysis platform
+- Security scanner
+skills:
+- pr-context-diff-analysis
+- risk-based-review-planning
+- review-finding-dedup
+- review-traceability

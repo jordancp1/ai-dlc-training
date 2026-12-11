@@ -1,0 +1,3 @@
+interface:
+  display_name: "Pr Context Diff Analysis"
+  short_description: "Reusable AIDLC capability for pr context diff analysis"

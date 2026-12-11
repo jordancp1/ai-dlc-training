@@ -1,0 +1,29 @@
+agent_id: engineering-implementation-orchestrator
+display_name: Engineering Implementation Orchestrator
+stage: 03-development
+type: Manager
+intent: Convert approved stories and architecture into controlled implementation plans
+  and coordinate engineering execution.
+expected_users:
+- Tech Lead
+- Developer
+- Engineering Lead
+governance_policies:
+- coding-standards
+- architecture-compliance
+- branch-policy
+- dependency-governance
+- secure-coding
+- change-scope
+connectors:
+- GitHub GitLab or Bitbucket
+- Jira or Azure DevOps
+- IDE
+- CI platform
+- Artifact repository
+- Code quality platform
+skills:
+- repository-impact-analysis
+- implementation-planning
+- dependency-change-analysis
+- implementation-traceability

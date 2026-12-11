@@ -1,0 +1,3 @@
+interface:
+  display_name: "Dependency Api Validation"
+  short_description: "Reusable AIDLC capability for dependency api validation"

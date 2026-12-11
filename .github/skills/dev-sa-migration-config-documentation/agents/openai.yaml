@@ -1,0 +1,3 @@
+interface:
+  display_name: "Migration Config Documentation"
+  short_description: "Reusable AIDLC capability for migration config documentation"

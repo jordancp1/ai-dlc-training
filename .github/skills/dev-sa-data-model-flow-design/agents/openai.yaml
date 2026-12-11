@@ -1,0 +1,3 @@
+interface:
+  display_name: "Data Model Flow Design"
+  short_description: "Reusable AIDLC capability for data model flow design"

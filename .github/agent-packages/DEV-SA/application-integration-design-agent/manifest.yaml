@@ -1,0 +1,29 @@
+agent_id: application-integration-design-agent
+display_name: Application & Integration Design Agent
+stage: 02-design-architecture
+type: Specialist
+intent: Produce application, component, API and integration designs from approved
+  architecture direction.
+expected_users:
+- Application Architect
+- Integration Architect
+- Tech Lead
+- Senior Developer
+governance_policies:
+- api-standards
+- integration-standards
+- versioning-compatibility
+- architecture-compliance
+- documentation-standard
+connectors:
+- GitHub GitLab or Bitbucket
+- Swagger or OpenAPI tooling
+- Postman
+- Confluence
+- API gateway
+- Miro or Lucidchart
+skills:
+- api-contract-design
+- component-sequence-design
+- integration-pattern-analysis
+- interface-compatibility

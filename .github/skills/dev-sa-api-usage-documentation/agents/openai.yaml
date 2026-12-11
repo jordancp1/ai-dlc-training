@@ -1,0 +1,3 @@
+interface:
+  display_name: "Api Usage Documentation"
+  short_description: "Reusable AIDLC capability for api usage documentation"

@@ -1,0 +1,30 @@
+agent_id: solution-architecture-orchestrator
+display_name: Solution Architecture Orchestrator
+stage: 02-design-architecture
+type: Manager
+intent: Coordinate solution architecture analysis using approved requirements, constraints
+  and existing-system evidence.
+expected_users:
+- Solution Architect
+- Enterprise Architect
+- Tech Lead
+- Platform Architect
+governance_policies:
+- architecture-standards
+- technology-policy
+- security-policy
+- adr-governance
+- assumption-management
+- human-approval
+connectors:
+- Confluence or SharePoint
+- GitHub GitLab or Bitbucket
+- Architecture repository
+- Backstage
+- Miro or Lucidchart
+- Jira
+skills:
+- architecture-context-analysis
+- nfr-architecture-mapping
+- architecture-option-tradeoff
+- architecture-risk-review

@@ -1,0 +1,29 @@
+agent_id: software-implementation-agent
+display_name: Software Implementation Agent
+stage: 03-development
+type: Specialist
+intent: Generate, modify, refactor and troubleshoot code within approved scope and
+  repository conventions.
+expected_users:
+- Developer
+- Senior Developer
+- Tech Lead
+governance_policies:
+- secure-coding
+- coding-standards
+- dependency-policy
+- secrets-policy
+- license-policy
+- test-policy
+connectors:
+- IDE or Cursor
+- GitHub GitLab or Bitbucket
+- CI/CD
+- Package registry
+- Code quality platform
+- Issue tracker
+skills:
+- code-generation-refactoring
+- unit-test-scaffolding
+- dependency-api-validation
+- build-error-analysis

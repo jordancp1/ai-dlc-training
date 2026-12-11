@@ -1,0 +1,3 @@
+interface:
+  display_name: "Privacy Data Classification"
+  short_description: "Reusable AIDLC capability for privacy data classification"

@@ -1,0 +1,29 @@
+agent_id: code-quality-security-reviewer
+display_name: Code Quality & Security Reviewer
+stage: 04-code-review
+type: Specialist
+intent: Perform deep correctness, quality, security, dependency and performance review
+  with evidence-backed findings.
+expected_users:
+- Reviewer
+- AppSec
+- Senior Developer
+- Tech Lead
+governance_policies:
+- secure-coding
+- vulnerability-policy
+- code-quality
+- dependency-security
+- privacy
+- performance-standards
+connectors:
+- Git platform
+- SAST or SCA platform
+- Code quality platform
+- CI
+- Approved vulnerability source
+skills:
+- vulnerability-code-smell-review
+- performance-error-review
+- dependency-risk-review
+- test-sufficiency-review

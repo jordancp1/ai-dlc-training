@@ -1,0 +1,3 @@
+interface:
+  display_name: "Integration Pattern Analysis"
+  short_description: "Reusable AIDLC capability for integration pattern analysis"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Test Sufficiency Review"
+  short_description: "Reusable AIDLC capability for test sufficiency review"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Performance Error Review"
+  short_description: "Reusable AIDLC capability for performance error review"

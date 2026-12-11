@@ -1,0 +1,3 @@
+interface:
+  display_name: "Troubleshooting Documentation"
+  short_description: "Reusable AIDLC capability for troubleshooting documentation"

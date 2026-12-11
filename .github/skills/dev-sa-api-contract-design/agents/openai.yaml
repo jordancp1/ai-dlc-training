@@ -1,0 +1,3 @@
+interface:
+  display_name: "Api Contract Design"
+  short_description: "Reusable AIDLC capability for api contract design"

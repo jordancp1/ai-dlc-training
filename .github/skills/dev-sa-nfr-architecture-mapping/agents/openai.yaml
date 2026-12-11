@@ -1,0 +1,3 @@
+interface:
+  display_name: "Nfr Architecture Mapping"
+  short_description: "Reusable AIDLC capability for nfr architecture mapping"

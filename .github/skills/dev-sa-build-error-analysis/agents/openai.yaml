@@ -1,0 +1,3 @@
+interface:
+  display_name: "Build Error Analysis"
+  short_description: "Reusable AIDLC capability for build error analysis"

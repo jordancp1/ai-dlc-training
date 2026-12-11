@@ -1,0 +1,3 @@
+interface:
+  display_name: "Repository Impact Analysis"
+  short_description: "Reusable AIDLC capability for repository impact analysis"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Security Control Mapping"
+  short_description: "Reusable AIDLC capability for security control mapping"
